@@ -31,6 +31,7 @@ class AdsLoaderProxyApi(override val pigeonRegistrar: ProxyApiRegistrar) :
   }
 
   override fun requestAds(pigeon_instance: AdsLoader, request: AdsRequest) {
+    AdRequestInspector.onRequestAds(pigeon_instance)
     pigeon_instance.requestAds(request)
   }
 }

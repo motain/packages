@@ -18,6 +18,7 @@ public class InteractiveMediaAdsPlugin: NSObject, FlutterPlugin {
     let plugin = InteractiveMediaAdsPlugin(binaryMessenger: registrar.messenger())
     let viewFactory = FlutterViewFactory(instanceManager: plugin.proxyApiRegistrar!.instanceManager)
     registrar.register(viewFactory, withId: "interactive_media_ads.packages.flutter.dev/view")
+    AdRequestInspector.register(with: registrar.messenger())
     registrar.publish(plugin)
   }
 

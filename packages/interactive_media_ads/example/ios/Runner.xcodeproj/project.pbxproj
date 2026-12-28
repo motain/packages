@@ -16,6 +16,7 @@
 		8F0EDFD72E4AA191001938E6 /* AdProxyAPITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F0EDFD42E4AA191001938E6 /* AdProxyAPITests.swift */; };
 		8F0EDFD92E4AA1B0001938E6 /* ViewTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F0EDFD82E4AA1B0001938E6 /* ViewTests.swift */; };
 		8F599BB12C2DD1FD0090A0DF /* AdsManagerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F599BB02C2DD1FD0090A0DF /* AdsManagerTests.swift */; };
+		0F34A0032F00000000000001 /* AdRequestInspectorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F34A0022F00000000000001 /* AdRequestInspectorTests.swift */; };
 		8F599BB32C2DD87D0090A0DF /* AdsLoaderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F599BB22C2DD87D0090A0DF /* AdsLoaderTests.swift */; };
 		8F599BB52C2DD8EC0090A0DF /* AdsLoaderDelegateTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F599BB42C2DD8EC0090A0DF /* AdsLoaderDelegateTests.swift */; };
 		8F599BB72C3327F10090A0DF /* AdsManagerDelegateTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F599BB62C3327F10090A0DF /* AdsManagerDelegateTests.swift */; };
@@ -78,6 +79,7 @@
 		8F0EDFD52E4AA191001938E6 /* UniversalAdIDProxyAPITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UniversalAdIDProxyAPITests.swift; sourceTree = "<group>"; };
 		8F0EDFD82E4AA1B0001938E6 /* ViewTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewTests.swift; sourceTree = "<group>"; };
 		8F599BB02C2DD1FD0090A0DF /* AdsManagerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdsManagerTests.swift; sourceTree = "<group>"; };
+		0F34A0022F00000000000001 /* AdRequestInspectorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdRequestInspectorTests.swift; sourceTree = "<group>"; };
 		8F599BB22C2DD87D0090A0DF /* AdsLoaderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdsLoaderTests.swift; sourceTree = "<group>"; };
 		8F599BB42C2DD8EC0090A0DF /* AdsLoaderDelegateTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdsLoaderDelegateTests.swift; sourceTree = "<group>"; };
 		8F599BB62C3327F10090A0DF /* AdsManagerDelegateTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdsManagerDelegateTests.swift; sourceTree = "<group>"; };
@@ -139,6 +141,7 @@
 				8F977DD82C2C8C6A00A90D4B /* AdLoadingErrorDataTests.swift */,
 				8F977DDA2C2C8D2E00A90D4B /* AdsLoadedDataTests.swift */,
 				8F599BB02C2DD1FD0090A0DF /* AdsManagerTests.swift */,
+				0F34A0022F00000000000001 /* AdRequestInspectorTests.swift */,
 				8F599BB22C2DD87D0090A0DF /* AdsLoaderTests.swift */,
 				8F599BB42C2DD8EC0090A0DF /* AdsLoaderDelegateTests.swift */,
 				8F599BB62C3327F10090A0DF /* AdsManagerDelegateTests.swift */,
@@ -364,6 +367,7 @@
 				8FC919922CA5D86F00188068 /* FriendlyObstructionTests.swift in Sources */,
 				8F977DD92C2C8C6A00A90D4B /* AdLoadingErrorDataTests.swift in Sources */,
 				8F0EDFD92E4AA1B0001938E6 /* ViewTests.swift in Sources */,
+				0F34A0032F00000000000001 /* AdRequestInspectorTests.swift in Sources */,
 				8F599BB32C2DD87D0090A0DF /* AdsLoaderTests.swift in Sources */,
 				8F977DD72C2C89A600A90D4B /* AdEventTests.swift in Sources */,
 				8F977DD32C2BA15100A90D4B /* TestProxyApiRegistrar.swift in Sources */,

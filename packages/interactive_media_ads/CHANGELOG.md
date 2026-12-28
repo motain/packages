@@ -1,3 +1,8 @@
+## 0.3.4
+
+* Adds `AdRequestInspector`, a debugging aid that reads the ad requests the IMA
+  SDK sent, including the parameters it added.
+
 ## 0.3.2
 
 * Removes the `AdSlot` ProxyApi and moves its members back onto

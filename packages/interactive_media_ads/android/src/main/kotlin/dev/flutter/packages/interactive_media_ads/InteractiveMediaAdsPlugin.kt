@@ -9,6 +9,7 @@ import android.view.View
 import io.flutter.embedding.engine.plugins.FlutterPlugin
 import io.flutter.embedding.engine.plugins.activity.ActivityAware
 import io.flutter.embedding.engine.plugins.activity.ActivityPluginBinding
+import io.flutter.plugin.common.MethodChannel
 import io.flutter.plugin.common.StandardMessageCodec
 import io.flutter.plugin.platform.PlatformView
 import io.flutter.plugin.platform.PlatformViewFactory
@@ -17,6 +18,7 @@ import io.flutter.plugin.platform.PlatformViewFactory
 class InteractiveMediaAdsPlugin : FlutterPlugin, ActivityAware {
   private lateinit var pluginBinding: FlutterPlugin.FlutterPluginBinding
   private lateinit var registrar: ProxyApiRegistrar
+  private lateinit var adRequestInspectorChannel: MethodChannel
 
   override fun onAttachedToEngine(flutterPluginBinding: FlutterPlugin.FlutterPluginBinding) {
     pluginBinding = flutterPluginBinding
@@ -28,9 +30,14 @@ class InteractiveMediaAdsPlugin : FlutterPlugin, ActivityAware {
     flutterPluginBinding.platformViewRegistry.registerViewFactory(
         "interactive_media_ads.packages.flutter.dev/view",
         FlutterViewFactory(registrar.instanceManager))
+
+    adRequestInspectorChannel =
+        MethodChannel(pluginBinding.binaryMessenger, AdRequestInspector.CHANNEL_NAME)
+    adRequestInspectorChannel.setMethodCallHandler(AdRequestInspector)
   }
 
   override fun onDetachedFromEngine(binding: FlutterPlugin.FlutterPluginBinding) {
+    adRequestInspectorChannel.setMethodCallHandler(null)
     registrar.ignoreCallsToDart = true
     registrar.tearDown()
     registrar.instanceManager.clear()

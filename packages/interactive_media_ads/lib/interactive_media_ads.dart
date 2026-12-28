@@ -4,6 +4,7 @@
 
 export 'src/ad.dart';
 export 'src/ad_display_container.dart';
+export 'src/ad_request_inspector.dart';
 export 'src/ads_loader.dart';
 export 'src/ads_manager_delegate.dart';
 export 'src/ads_rendering_settings.dart';
